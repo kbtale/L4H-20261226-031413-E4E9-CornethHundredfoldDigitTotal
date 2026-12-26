@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-031413-E4E9-CornethHundredfoldDigitTotal",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "99460508ee360c364e7cb6c58da180e4a2fae4a0f5b731c2c790c358b98e1152",
+      "source": {
+        "revision": "04bcdc28ab411094fbef30b999466b5723336510",
+        "path": "README.md",
+        "sha256": "1358eaab790f78f3d936e24e6b3d8fa418afa5b5523166f4d6b0d839af020ffe",
+        "authors": [
+          "David A. Corneth"
+        ],
+        "locator": "Debapriyay Mukhopadhyay, OEIS A316312, revision forty two, lines five through eleven, David A. Corneth’s question in the last comment.",
+        "prior_credit": "David A. Corneth asked this question in Debapriyay Mukhopadhyay’s entry. N. J. A. Sloane later edited the wording."
+      },
+      "reading": {
+        "en": {
+          "statement": "If a positive integer $k$ divides the total decimal digit sum of the positive integers below $k$, must $100k$ divide the total decimal digit sum of those below $100k$?",
+          "title": "Does multiplication by one hundred preserve divisibility of the preceding digit total",
+          "value": "The question concerns every starting member, including those with several nonzero digits."
+        },
+        "zh": {
+          "statement": "若正整数 $k$ 能整除所有小于 $k$ 的正整数的十进制数位和之和，那么 $100k$ 是否一定能整除所有小于 $100k$ 的正整数的十进制数位和之和？",
+          "title": "乘以一百后还能整除所有较小正整数的数位和之和吗",
+          "value": "问题涉及任意入列整数，包括有多个非零数码的情形。"
+        }
+      }
+    }
+  }
 }
