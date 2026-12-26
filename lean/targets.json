@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "99460508ee360c364e7cb6c58da180e4a2fae4a0f5b731c2c790c358b98e1152",
-      "source": {
-        "revision": "04bcdc28ab411094fbef30b999466b5723336510",
-        "path": "README.md",
-        "sha256": "1358eaab790f78f3d936e24e6b3d8fa418afa5b5523166f4d6b0d839af020ffe",
-        "authors": [
-          "David A. Corneth"
-        ],
-        "locator": "Debapriyay Mukhopadhyay, OEIS A316312, revision forty two, lines five through eleven, David A. Corneth’s question in the last comment.",
-        "prior_credit": "David A. Corneth asked this question in Debapriyay Mukhopadhyay’s entry. N. J. A. Sloane later edited the wording."
-      },
       "reading": {
         "en": {
           "statement": "If a positive integer $k$ divides the total decimal digit sum of the positive integers below $k$, must $100k$ divide the total decimal digit sum of those below $100k$?",
@@ -35,7 +23,43 @@
           "title": "乘以一百后还能整除所有较小正整数的数位和之和吗",
           "value": "问题涉及任意入列整数，包括有多个非零数码的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The input is positive. One is allowed and its empty total is zero. Both endpoints are excluded from their respective sums.",
+        "correspondence": {
+          "conclusion": "Membership implies membership of the hundredfold multiple.",
+          "correspondence": "The predicate is evaluated twice on the same input before and after multiplication. The conclusion recomputes both the divisor and the range, without assuming the converse.",
+          "definitions": "For a positive integer take all nonnegative integers strictly below it and sum their decimal digits. The extra zero contributes the empty sum. Require the positive integer to divide the resulting sum.",
+          "hypotheses": "For $k\\ge 1$ an integer, let $s(j)$ be the sum of the ordinary decimal digits of $j$ and put $T(k)=\\sum_{j=1}^{k-1}s(j)$, with $T(1)=0$. Call $k$ a member if $k\\mid T(k)$.",
+          "reviewer": "site-review-7Jj2fpOtMwGjqv1A7Z2ahHBNgKgcvQdrJX-7zV-zF0c",
+          "scope": "The input is positive. One is allowed and its empty total is zero. Both endpoints are excluded from their respective sums.",
+          "source_statement": "If a positive integer $k$ divides the total decimal digit sum of the positive integers below $k$, must $100k$ divide the total decimal digit sum of those below $100k$?"
+        },
+        "dependencies": "Decimal digits, sums of finite lists, parity, natural powers and divisibility.",
+        "domains": "For a positive integer take all nonnegative integers strictly below it and sum their decimal digits. The extra zero contributes the empty sum. Require the positive integer to divide the resulting sum.",
+        "evidence": {
+          "audit_sha256": "38450c5d0b954d348f4b5574274e3687499180f92d24fc888514e6909df4d691",
+          "owner_pull_request": 1,
+          "proposal_sha256": "da61cdd283d2881d31bedfce8f155cdaa87c1e33b612ba51ce05e4f0c9d08ff1"
+        },
+        "nonvacuity": "The source gives twelve as an example with total forty eight and sixteen as a nonmember. One and twenty instantiate the two parity cases.",
+        "preparer": "site-publication-04bcdc28ab411094fbef30b999466b5723336510",
+        "reviewer": "site-review-7Jj2fpOtMwGjqv1A7Z2ahHBNgKgcvQdrJX-7zV-zF0c",
+        "source_sha256": "1358eaab790f78f3d936e24e6b3d8fa418afa5b5523166f4d6b0d839af020ffe",
+        "target_digest": "99460508ee360c364e7cb6c58da180e4a2fae4a0f5b731c2c790c358b98e1152"
+      },
+      "source": {
+        "authors": [
+          "David A. Corneth"
+        ],
+        "locator": "Debapriyay Mukhopadhyay, OEIS A316312, revision forty two, lines five through eleven, David A. Corneth’s question in the last comment.",
+        "path": "README.md",
+        "prior_credit": "David A. Corneth asked this question in Debapriyay Mukhopadhyay’s entry. N. J. A. Sloane later edited the wording.",
+        "revision": "04bcdc28ab411094fbef30b999466b5723336510",
+        "sha256": "1358eaab790f78f3d936e24e6b3d8fa418afa5b5523166f4d6b0d839af020ffe"
+      },
+      "state": "ready",
+      "target_digest": "99460508ee360c364e7cb6c58da180e4a2fae4a0f5b731c2c790c358b98e1152"
     }
   }
 }
