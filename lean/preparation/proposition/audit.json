@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The digit list for zero is empty and contributes zero.",
+      "clause": "digits",
+      "conclusion": "The orientation of the digit list has no effect on its sum.",
+      "definitions": "The sum is over the ordinary decimal digits of the integer being evaluated.",
+      "dependencies": "The pinned declaration Nat.digits at lines seventy-seven through eighty implements this list.",
+      "hypotheses": "The argument ranges over the nonnegative integers below the candidate.",
+      "nonvacuity": "The decimal digits of twelve independently give a sum of three.",
+      "quantifiers": "Every summand uses its own natural-number argument and the same base ten.",
+      "scope_and_credit": "The digit-sum operation is that specified in Mukhopadhyay's defining line.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For candidate one the intended positive range is empty and the total is zero.",
+      "clause": "range",
+      "conclusion": "Adding the extra zero summand preserves precisely the intended preceding total.",
+      "definitions": "List.range starts at zero and stops just before its supplied argument.",
+      "dependencies": "The computation uses natural list mapping and natural addition with no truncation.",
+      "hypotheses": "The membership predicate separately requires the candidate to be positive.",
+      "nonvacuity": "Directly summing one through six yields the reported total at seven.",
+      "quantifiers": "For each candidate k the summation includes every smaller positive integer.",
+      "scope_and_credit": "The source defining line starts at one and stops at the preceding integer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One passes with a zero total while zero is excluded by the first conjunct.",
+      "clause": "divides",
+      "conclusion": "Both the sign condition and the divisibility condition are present.",
+      "definitions": "Natural divisibility requires the preceding total to be a multiple of the candidate.",
+      "dependencies": "The Lean divisibility relation matches the usual natural-number relation.",
+      "hypotheses": "The candidate is required to be at least one and so cannot be zero.",
+      "nonvacuity": "Twelve passes because forty-eight is four times twelve.",
+      "quantifiers": "The relation is evaluated independently at each tested candidate k.",
+      "scope_and_credit": "Mukhopadhyay gives the exact membership rule applying to each of the three proposals.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is a valid input and zero is excluded by the membership rule.",
+      "clause": "input",
+      "conclusion": "The condition is about every member of the sequence including those with several nonzero digits.",
+      "definitions": "The antecedent is precisely the existing digit-total membership rule.",
+      "dependencies": "The exact statement uses the same total and divisibility test as the preceding source definition.",
+      "hypotheses": "Positivity and divisibility are both inherited from that antecedent.",
+      "nonvacuity": "Twelve is a valid input since the preceding total is forty-eight.",
+      "quantifiers": "The implication is universal over the natural-number candidate supplied to it.",
+      "scope_and_credit": "Corneth introduced the question in revision twenty-nine on July first, 2018.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the least valid input one the new candidate is one hundred and the total is nine hundred.",
+      "clause": "output",
+      "conclusion": "The conclusion requires the larger total to be divisible by the hundredfold value.",
+      "definitions": "The output is the multiplication of the same natural candidate by one hundred.",
+      "dependencies": "Partitioning the new range into hundred-element blocks gives the exact scaling identity.",
+      "hypotheses": "The condition is forward and assumes only that the original candidate is a member.",
+      "nonvacuity": "At input twelve the new candidate is twelve hundred with preceding total 15600.",
+      "quantifiers": "For each input satisfying the antecedent the conclusion is an implication at its hundredfold multiple.",
+      "scope_and_credit": "This matches Corneth's question, and revision thirty-three by Sloane adjusts only its wording.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "da61cdd283d2881d31bedfce8f155cdaa87c1e33b612ba51ce05e4f0c9d08ff1",
+  "repository": "lean4human/L4H-20261226-031413-E4E9-CornethHundredfoldDigitTotal",
+  "reviewer_operation": "site-review-7Jj2fpOtMwGjqv1A7Z2ahHBNgKgcvQdrJX-7zV-zF0c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The decimal-digit definition, strict preceding range and positive divisibility predicate agree in the source, both publication languages and Lean. The original history records the forward question in revision twenty-nine. An independent Lean check resolves the implication positively. In every ten-element block the higher digits recur ten times and the units digits sum to forty-five. Applying this twice gives one hundred times the preceding total plus nine hundred times the original candidate. Each term is divisible by the hundredfold candidate when the original candidate is a member.",
+  "source_digest": "1358eaab790f78f3d936e24e6b3d8fa418afa5b5523166f4d6b0d839af020ffe",
+  "target_id": "proposition"
+}
